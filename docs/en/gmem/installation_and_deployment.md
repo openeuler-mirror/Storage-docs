@@ -18,7 +18,7 @@ This section describes how to install and deploy GMEM.
 
 * Prepare files.
 
-  [CANN Community Version History - Ascend Community (hiascend.com)](https://www.hiascend.com/en/software/cann/community-history)
+  [CANN Community Version History - Ascend Community (hiascend.com)](https://www.hiascend.com/en-sg/cann/download)
 
   [Firmware and Driver - Ascend Community (hiascend.com)](https://www.hiascend.com/en/hardware/firmware-drivers/community?product=2&model=19&cann=6.0.1.alpha001&driver=1.0.18.alpha)
 
